@@ -1,0 +1,184 @@
+﻿body {
+    font-family: Arial, sans-serif;
+    background: #f7f7f7;
+    text-align: left;
+}
+
+p {
+    color: grey;
+    font-size:14px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e0e0e0; 
+    border-radius: 10px; 
+    font-size: 14px;
+    box-sizing: border-box;
+    outline: none;
+    background-color: #fff;
+}
+
+    input::placeholder {
+        color: #bbb;
+    }
+
+    input:focus {
+        border-color: #999;
+    }
+
+.container {
+    max-width: 400px;
+    margin: auto;
+    margin-top: 60px;
+    padding: 20px;
+}
+
+.logo {
+    color: orange;
+    font-weight: bold;
+    font-family: Ebrima;
+    text-align: center;
+    font-size: 35pt;
+}
+
+.title_pg1 {
+    color: dimgrey;
+    margin-top: 50px;
+    text-align: left;
+    font-family: 'Playfair Display', serif;
+    font-size: 40pt;
+    font-weight: 100;
+}
+
+.title_pg2 {
+    color: gray;
+    margin-top: 30px;
+    text-align: left;
+    font-family: 'Playfair Display', serif;
+    font-size: 30pt;
+    font-weight:100;
+}
+.subtitle {
+    color: orange;
+    margin: 20px 0;
+    font-family: Arial;
+    margin-bottom: 50px;
+}
+
+.input_caption{
+    padding-top:15px;
+    font-size:13px;
+}
+
+.input-group {
+    display: flex;
+    align-items: center;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 8px;
+    gap: 10px;
+}
+
+.select-wrapper {
+    position: relative;
+}
+
+select {
+    border: none;
+    background: transparent;
+    font-size: 16px;
+    appearance: none;
+    padding-right: 15px;
+    cursor: pointer;
+}
+
+.arrow {
+    position: absolute;
+    right: 0;
+    top: 3px;
+    font-size: 12px;
+    color: #999;
+    pointer-events: none;
+}
+
+.birthday {
+    display: flex;
+    gap: 10px;
+}
+
+#day,#month {
+    flex: 1;
+    text-align: center;
+}
+
+#year {
+    flex: 2; 
+    text-align: center;
+}
+
+button {
+    background: orange;
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    border-radius: 25px;
+    margin-top: 25px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+    button:hover {
+        opacity: 0.9;
+    }
+
+.error {
+    color: red;
+    font-size: 10px;
+    text-align: left;
+}
+
+.footer {
+    margin-top: 40px;
+    font-size: 12px;
+    color: #aaa;
+    text-align: center;
+    border-top: 1px solid #ccc;
+    padding-top: 20px;
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: #666;
+}
+
+    .checkbox-group input {
+        width: 16px;
+        height: 16px;
+    }
+
+    .checkbox-group label {
+        font-size: 12px;
+        color:gray;
+    }
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+    td:first-child {
+        font-weight: bold;
+        width: 40%;
+        color: orange;
+    }

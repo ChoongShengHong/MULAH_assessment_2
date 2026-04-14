@@ -1,0 +1,44 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+    <div class="container">
+        <h1 class="logo">MULAH</h1>
+
+        <h2 class="title_pg2"><b>Registration</b></h2>
+        <p class="italic_subtitle"><i>Please fill up your details.</i></p>
+
+        <p class="input_caption"><b>Name</b></p>
+        <input type="text" id="name" placeholder="Enter Name">
+        <p id="nameError" class="error"></p>
+
+        <p class="input_caption"><b>Birthday</b></p>
+        <div class="birthday">
+            <input type="text" id="day" placeholder="DD">
+            <input type="text" id="month" placeholder="MM">
+            <input type="text" id="year" placeholder="YYYY">
+        </div>
+        <p id="bdayError" class="error"></p>
+
+        <p class="input_caption"><b>Email</b></p>
+        <input type="text" id="email" placeholder="Email Address">
+        <p id="emailError" class="error"></p>
+
+        <div class="form-group checkbox-group">
+            <input type="checkbox" id="no_email">
+            <label for="no_email"><i>No email address</i></label>
+        </div>
+
+        <button onclick="submitForm()">Continue</button>
+
+        <p class="footer">Powered by <a href="https://www.mulahrewards.com/" target="_blank">MulahRewards.com</a></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
